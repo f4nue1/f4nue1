@@ -24,22 +24,16 @@ I'm Fanueal Gessese, a computer science student at Minnesota State University, M
 
 <table>
   <tr>
-    <td width="96"><a href="https://github.com/f4nue1/passmatric"><img src="assets/passmatric.svg" width="96" alt="Pixel art book"></a></td>
-    <td width="324"><b><a href="https://github.com/f4nue1/passmatric">PassMatric</a></b><br>Notes, flashcards and practice questions for the Ethiopian Grade 12 exam.<br><sub>JavaScript, Python, PostgreSQL</sub></td>
-    <td width="96"><a href="https://github.com/f4nue1/Link-Sentinel"><img src="assets/links.svg" width="96" alt="Pixel art chain links"></a></td>
-    <td width="324"><b><a href="https://github.com/f4nue1/Link-Sentinel">Link Sentinel</a></b><br>Finds broken links and images in Markdown docs and gives them a health score.<br><sub>Python</sub></td>
+    <td width="50%" valign="top"><a href="https://github.com/f4nue1/passmatric"><img src="assets/passmatric.svg" width="96" alt="Pixel art book"></a><br><b><a href="https://github.com/f4nue1/passmatric">PassMatric</a></b><br>Notes, flashcards and practice questions for the Ethiopian Grade 12 exam.<br><sub>JavaScript, Python, PostgreSQL</sub></td>
+    <td width="50%" valign="top"><a href="https://github.com/f4nue1/Link-Sentinel"><img src="assets/links.svg" width="96" alt="Pixel art chain links"></a><br><b><a href="https://github.com/f4nue1/Link-Sentinel">Link Sentinel</a></b><br>Finds broken links and images in Markdown docs and gives them a health score.<br><sub>Python</sub></td>
   </tr>
   <tr>
-    <td><a href="https://github.com/f4nue1/Credit-Card-Fraud-Detection"><img src="assets/fraud.svg" width="96" alt="Pixel art bank card"></a></td>
-    <td><b><a href="https://github.com/f4nue1/Credit-Card-Fraud-Detection">Credit Card Fraud Detection</a></b><br>Trains, scores and inspects fraud models from the command line.<br><sub>Python, scikit-learn</sub></td>
-    <td><a href="https://github.com/f4nue1/Nurse-Shift-Scheduler"><img src="assets/scheduler.svg" width="96" alt="Pixel art calendar"></a></td>
-    <td><b><a href="https://github.com/f4nue1/Nurse-Shift-Scheduler">Nurse Shift Scheduler</a></b><br>A full stack web app for planning nurse shifts.<br><sub>Python, Flask</sub></td>
+    <td width="50%" valign="top"><a href="https://github.com/f4nue1/Credit-Card-Fraud-Detection"><img src="assets/fraud.svg" width="96" alt="Pixel art bank card"></a><br><b><a href="https://github.com/f4nue1/Credit-Card-Fraud-Detection">Credit Card Fraud Detection</a></b><br>Trains, scores and inspects fraud models from the command line.<br><sub>Python, scikit-learn</sub></td>
+    <td width="50%" valign="top"><a href="https://github.com/f4nue1/Nurse-Shift-Scheduler"><img src="assets/scheduler.svg" width="96" alt="Pixel art calendar"></a><br><b><a href="https://github.com/f4nue1/Nurse-Shift-Scheduler">Nurse Shift Scheduler</a></b><br>A full stack web app for planning nurse shifts.<br><sub>Python, Flask</sub></td>
   </tr>
   <tr>
-    <td><a href="https://github.com/f4nue1/Password-Leak-Checker"><img src="assets/password.svg" width="96" alt="Pixel art padlock"></a></td>
-    <td><b><a href="https://github.com/f4nue1/Password-Leak-Checker">Password Leak Checker</a></b><br>Checks whether a password has appeared in a known data breach.<br><sub>Python</sub></td>
-    <td><a href="https://github.com/f4nue1/neetcode-submissions"><img src="assets/solutions.svg" width="96" alt="Pixel art code window"></a></td>
-    <td><b><a href="https://github.com/f4nue1/neetcode-submissions">NeetCode</a> and <a href="https://github.com/f4nue1/Leet-Code-Submission">LeetCode</a></b><br>My solutions to coding problems.<br><sub>Python, C++</sub></td>
+    <td width="50%" valign="top"><a href="https://github.com/f4nue1/Password-Leak-Checker"><img src="assets/password.svg" width="96" alt="Pixel art padlock"></a><br><b><a href="https://github.com/f4nue1/Password-Leak-Checker">Password Leak Checker</a></b><br>Checks whether a password has appeared in a known data breach.<br><sub>Python</sub></td>
+    <td width="50%" valign="top"><a href="https://github.com/f4nue1/neetcode-submissions"><img src="assets/solutions.svg" width="96" alt="Pixel art code window"></a><br><b><a href="https://github.com/f4nue1/neetcode-submissions">NeetCode</a> and <a href="https://github.com/f4nue1/Leet-Code-Submission">LeetCode</a></b><br>My solutions to coding problems.<br><sub>Python, C++</sub></td>
   </tr>
 </table>
 
